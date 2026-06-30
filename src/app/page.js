@@ -454,10 +454,10 @@ export default function Home() {
         {/* Footer */}
         <footer className="footer">
           <div className="footer-top">
-            <h2 className="footer-title">Unwind<br />Studios</h2>
+            <h2 className="footer-title">Game<br />Genesis</h2>
             <div className="footer-cta-col">
               <p>Ready to build something bold?</p>
-              <a href="mailto:contact@unwindstudios.com" className="footer-btn">
+              <a href="mailto:contact@gamegenesis.com" className="footer-btn">
                 Start a Project
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M7 17L17 7M17 7H7M17 7v10" /></svg>
               </a>
